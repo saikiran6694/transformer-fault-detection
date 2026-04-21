@@ -1,5 +1,9 @@
+from data_pipeline import run_pipeline
+
 def main():
-    print("Hello from transformer-fault-prediction!")
+    print("Running the Transformer Fault Prediction Pipeline")
+
+    run_pipeline()
 
 
 if __name__ == "__main__":
